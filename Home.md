@@ -1,1 +1,1 @@
-Welcome to the gregtech6 wiki!
+Welcome to the GregTech6 unofficial wiki!

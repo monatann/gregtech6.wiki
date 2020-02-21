@@ -1,4 +1,4 @@
-# Modpack Mode
+# Modpack mode
 Editing...
 # Non-Modpack mode
 ## Invar Age

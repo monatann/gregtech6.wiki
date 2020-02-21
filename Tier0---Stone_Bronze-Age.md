@@ -17,7 +17,7 @@ Editing...
 11. clay -> ceramic plate 2000K (TO-DO remove ceramic crucible recipe)
 12. stone steam boiler + ceramic funnel -> 16/2 = 8steam/t
 13. steam turbine(16steam -> 8RU)
-14. assembler (TO-DO new machine/recipe)
+14. stone assembler (TO-DO new machine/recipe)
 15. Invar(1916K)
 
 # Limit

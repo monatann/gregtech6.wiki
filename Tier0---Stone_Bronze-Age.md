@@ -19,10 +19,9 @@ Editing...
 13. steam turbine(16steam -> 8RU)
 14. assembler (TO-DO new machine/recipe)
 15. Invar(1916K)
-16. Invar crucible(2395K) (TO-DO assembler recipe)
 
 # Limit
-1. Crucible: Invar, 2395K
+1. Crucible: Living Rock, 2250K
 2. HU: Stone, 8HU
 3. Steam: Stone, 8steam/t
 4. RU: Stone, In 1-32steam/t, Out 4-16RU/t

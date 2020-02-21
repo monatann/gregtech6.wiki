@@ -28,4 +28,4 @@ Editing...
 4. RU: Stone, In 1-32steam/t, Out 4-16RU/t
 
 # Memo
-pipe recipe should be changed
+1. pipe recipe should be changed

@@ -19,9 +19,8 @@ Editing...
 13. steam turbine(16steam -> 8RU)
 14. ULV circuit
 15. ULV dynamo(1-16RU -> 2-8EU)
-16. ULV battery
-17. stone assembler (TO-DO new machine/recipe, need EU)
-18. Invar(1916K)
+16. stone assembler (TO-DO new machine/recipe, need EU)
+17. Invar(1916K)
 
 # Limit
 1. Crucible: Living Rock, 2250K
@@ -32,3 +31,4 @@ Editing...
 
 # Memo
 1. pipe recipe should be changed
+2. can't make ULV battery in this stage

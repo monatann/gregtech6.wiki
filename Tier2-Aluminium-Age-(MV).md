@@ -1,0 +1,18 @@
+# Modpack mode
+Editing...
+# Non-Modpack mode
+## Aluminium Age (MV)
+1. MV circuit
+2. MV transformer(In 64-256RU, Out 32-128EU)
+3. MV assembler
+4. MV dynamo(In 64-256RU -> Out 8-32EU)
+5. MV circuit assembler (TO-DO new machine/recipe, need EU)
+6. MV Electrolyzer
+7. Titanium(1941K)
+#Limit
+1. Crucible: Chromium, 2725K
+2. HU: Galvanized Steel, 128HU
+3. Steam: 256steam/t
+4. RU: Galvanized Steel, In 128-512steam/t, Out 64-256RU/t
+5. KU: Galvanized Steel, In 256-512steam/t, Out 64-256KU/t
+6. EU: 16-64RU -> 8-32EU

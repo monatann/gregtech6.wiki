@@ -19,7 +19,7 @@ Editing...
 13. steam turbine(16steam -> 8RU)
 14. ULV circuit
 15. ULV dynamo(1-16RU -> 2-8EU)
-16. stone assembler (TO-DO new machine/recipe, need EU)
+16. ULV circuit assembler (TO-DO new machine/recipe, need EU)
 17. Invar(1916K)
 
 # Limit

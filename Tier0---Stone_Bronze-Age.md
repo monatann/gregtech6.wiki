@@ -1,7 +1,7 @@
 # Modpack mode
 Editing...
 
-# Not Modpack mode
+# Non-Modpack mode
 ## Stone Age
 1. flint + stick -> axe/pickaxe (TO-DO remove rock pickaxe/axe)
 2. wood -> crafting table

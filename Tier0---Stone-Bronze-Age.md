@@ -14,7 +14,7 @@ Editing...
 9. Botania Living rock -> Crucible(2250K) (TO-DO new recipe)
 10. clay -> ceramic plate 2000K -> Crucible(2500K)
 11. iron(1811K)
-12. Cauldron/bucket
+12. Cauldron/bucket (TO-DO Cauldron recipe/disable witchery)
 13. Invar(1916K)
 
 # Limit

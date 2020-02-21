@@ -15,4 +15,4 @@ Editing...
 3. Steam: 256steam/t
 4. RU: Galvanized Steel, In 128-512steam/t, Out 64-256RU/t
 5. KU: Galvanized Steel, In 256-512steam/t, Out 64-256KU/t
-6. EU: 16-64RU -> 8-32EU
+6. EU: 64-256RU, Out 32-128EU

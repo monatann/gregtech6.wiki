@@ -1,7 +1,7 @@
 # Modpack mode
 Editing...
 # Non-Modpack mode
-## Invar Age
+## Invar Age (LV)
 1. LV circuit
 2. ULV-LV transformer(4-16EU -> 16-64EU)
 3. LV assembler

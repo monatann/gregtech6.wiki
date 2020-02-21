@@ -1,7 +1,7 @@
 # Modpack mode
 Editing...
 # Non-Modpack mode
-## Galvanized Steel Age
+## Galvanized Steel Age (LV)
 1. LV circuit
 2. LV transformer(In 16-64RU, Out 4-16EU)
 3. LV assembler

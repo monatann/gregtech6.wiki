@@ -9,7 +9,7 @@ Editing...
 5. MV circuit assembler (TO-DO new machine/recipe, need EU)
 6. MV Electrolyzer
 7. Titanium(1941K)
-#Limit
+# Limit
 1. Crucible: Chromium, 2725K
 2. HU: Galvanized Steel, 128HU
 3. Steam: 256steam/t

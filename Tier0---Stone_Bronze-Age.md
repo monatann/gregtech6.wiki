@@ -17,14 +17,18 @@ Editing...
 11. clay -> ceramic plate 2000K (TO-DO remove ceramic crucible recipe)
 12. stone steam boiler + ceramic funnel -> 16/2 = 8steam/t
 13. steam turbine(16steam -> 8RU)
-14. stone assembler (TO-DO new machine/recipe)
-15. Invar(1916K)
+14. ULV circuit
+15. ULV dynamo(1-16RU -> 2-8EU)
+16. ULV battery
+17. stone assembler (TO-DO new machine/recipe, need EU)
+18. Invar(1916K)
 
 # Limit
 1. Crucible: Living Rock, 2250K
 2. HU: Stone, 8HU
 3. Steam: Stone, 8steam/t
 4. RU: Stone, In 1-32steam/t, Out 4-16RU/t
+5. EU: ULV, 8EU
 
 # Memo
 1. pipe recipe should be changed

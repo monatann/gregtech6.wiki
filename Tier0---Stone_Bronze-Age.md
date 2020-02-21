@@ -26,3 +26,6 @@ Editing...
 2. HU: Stone, 8HU
 3. Steam: Stone, 8steam/t
 4. RU: Stone, In 1-32steam/t, Out 4-16RU/t
+
+# Memo
+pipe recipe should be changed

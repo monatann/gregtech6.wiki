@@ -9,6 +9,7 @@ Editing...
 5. EV circuit assembler (TO-DO new machine/recipe, need EU)
 6. Niobium-Titanium (2345K)
 7. Niobium-Titanium Crucible (2931K)
+8. Tungsten Dust
 8. Tunstensteel (2870K)
 ## Limit
 1. Crucible: Niobium-Titanium Crucible, 2931K

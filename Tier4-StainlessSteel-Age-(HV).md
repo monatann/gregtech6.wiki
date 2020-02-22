@@ -19,7 +19,7 @@ Editing...
 3. Steam: 1024steam/t
 4. RU: Titanium, In 512-2048steam/t, Out 256-1024RU/t
 5. KU: Titanium, In 625-2500steam/t, Out 256-1024KU/t
-6. In 64-256EU, Out 256-1024EU
+6. EU: In 64-256EU, Out 256-1024EU
 
 ## Memo
 Distillation Tower/Cryo Distillation Tower input should be changed, 512GU

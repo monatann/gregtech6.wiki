@@ -1,7 +1,7 @@
 # Modpack mode
 Editing...
 # Non-Modpack mode
-## Tungstensteel Age (EV)
+## Tungstensteel Age (IV)
 1. HSS-G (2870K)
 2. IV circuit
 3. IV transformer(In 1024-4096EU, Out 4096-16384EU)

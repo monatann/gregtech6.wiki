@@ -11,9 +11,9 @@ Editing...
 7. Niobium-Titanium Crucible (2931K)
 8. Tunstensteel (2870K)
 ## Limit
-Crucible: Niobium-Titanium Crucible, 2931K
-HU: Titanium, 512HU
-Steam: 1024steam/t
-RU: Titanium, In 512-2048steam/t, Out 256-1024RU/t
-KU: Titanium, In 625-2500steam/t, Out 256-1024KU/t
-EU: In 256-1024EU, Out 1024-4096EU
+1. Crucible: Niobium-Titanium Crucible, 2931K
+2. HU: Titanium, 512HU
+3. Steam: 1024steam/t
+4. RU: Titanium, In 512-2048steam/t, Out 256-1024RU/t
+5. KU: Titanium, In 625-2500steam/t, Out 256-1024KU/t
+6. EU: In 256-1024EU, Out 1024-4096EU

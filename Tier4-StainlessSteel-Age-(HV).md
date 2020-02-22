@@ -16,7 +16,7 @@ Editing...
 ## Limit
 1. Crucible: Chromium, 2725K
 2. HU: Galvanized Steel, 128HU
-3. Steam: 1024steam/t
+3. Steam: 256steam/t
 4. RU: Galvanized Steel, In 128-512steam/t, Out 64-256RU/t
 5. KU: Galvanized Steel, In 256-512steam/t, Out 64-256KU/t
 6. EU: In 64-256EU, Out 256-1024EU

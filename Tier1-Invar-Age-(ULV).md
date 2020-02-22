@@ -13,7 +13,7 @@ Editing...
 9. steam engine In 16-64steam Out 8-32KU
 10. steel(2046K- need air) (TO-DO air color)
 11. drain -> dryer (TO-DO change drain recipe, need steel)
-12. stainless steel(1943K) -> Bath -> galvanized steel (TO-DO Bath recipe)
+12. Bath -> galvanized steel (TO-DO Bath recipe, not stainless)
 
 # Limit
 1. Crucible: Chromium, 2725K

@@ -9,6 +9,9 @@ Editing...
 4. cobblestone -> stone plate
 5. Anvil -> Stone Burning Box -> Extruder -> Crucible(1375K)
 6. Tin+Copper 1357K -> Bronze
+
+***
+
 7. Bronze Crucible(1696K) (TO-DO extruder recipe)
 ## Bronze Age (ULV)
 8. Botania Living rock -> Crucible(2250K) (TO-DO recipe)

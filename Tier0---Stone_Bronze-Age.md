@@ -6,7 +6,7 @@ Editing...
 1. flint + stick -> axe/pickaxe
 2. wood -> crafting table
 3. hammer/Wrench/Chisel..etc
-4. cobblestone -> stone plate (TO-DO recipe)
+4. cobblestone -> stone plate
 5. Stone BurningBox -> Extruder -> Crucible(1375K) (TO-DO recipe)
 6. Tin+Copper 1357K -> Bronze
 7. Bronze Crucible(1696K) (TO-DO extruder recipe)

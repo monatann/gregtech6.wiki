@@ -7,7 +7,7 @@ Editing...
 2. wood -> crafting table
 3. hammer/Wrench/Chisel..etc
 4. cobblestone -> stone plate
-5. Stone BurningBox -> Extruder -> Crucible(1375K) (TO-DO recipe)
+5. Anvil -> Stone Burning Box -> Extruder -> Crucible(1375K)
 6. Tin+Copper 1357K -> Bronze
 7. Bronze Crucible(1696K) (TO-DO extruder recipe)
 ## Bronze Age (ULV)
@@ -27,3 +27,4 @@ Editing...
 
 # Memo
 1. pipe recipe should be changed
+2. Change Furnace recipe(need oven to make)

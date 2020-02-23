@@ -14,7 +14,7 @@ Editing...
 
 7. Bronze Crucible(1696K) (TO-DO extruder recipe)
 ## Bronze Age (ULV)
-8. Botania Living rock -> Crucible(2250K) (TO-DO recipe)
+8. NetherBrick -> Crucible(2250K) (TO-DO recipe)
 9. iron(1811K)
 10. Cauldron/bucket (TO-DO recipe/disable witchery house)
 11. clay -> ceramic plate 2000K (TO-DO remove ceramic crucible recipe)
@@ -23,7 +23,7 @@ Editing...
 14. Invar(1916K)
 
 # Limit
-1. Crucible: Living Rock, 2250K
+1. Crucible: Nether Brick, 2250K
 2. HU: Stone, 8HU
 3. Steam: Stone, 8steam/t
 4. RU: Stone, In 1-32steam/t, Out 4-16RU/t

@@ -3,7 +3,7 @@ Editing...
 
 # Non-Modpack mode
 ## Stone Age
-1. flint + stick -> axe/pickaxe (TO-DO remove rock pickaxe/axe)
+1. flint + stick -> axe/pickaxe
 2. wood -> crafting table
 3. hammer/Wrench/Chisel..etc
 4. cobblestone -> stone plate (TO-DO recipe)

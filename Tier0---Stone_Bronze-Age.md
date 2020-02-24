@@ -10,7 +10,7 @@ Editing...
 5. Anvil -> Stone Burning Box -> Extruder -> Crucible(1375K)
 6. Tin+Copper 1357K -> Bronze
 7. Bronze Crucible(1696K)
-## Bronze Age (ULV)
+## Bronze Age
 8. Stone Oven
 9. Ceramic(1680K) -> Ceramic Crucible(2000K)
 10. iron(1811K)

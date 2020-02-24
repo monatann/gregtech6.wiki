@@ -14,7 +14,7 @@ Editing...
 8. Stone Oven
 9. Ceramic(1680K) -> Ceramic Crucible(2000K)
 10. iron(1811K)
-11. Cauldron/bucket (TO-DO recipe/disable witchery house)
+11. Cauldron/bucket (TO-DO disable witchery house)
 12. stone steam boiler + ceramic funnel -> 16/2 = 8steam/t
 13. steam turbine(16steam -> 8RU)
 14. Invar(1916K)
